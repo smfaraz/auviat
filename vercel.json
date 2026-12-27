@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/:path*", "destination": "https://www.auviatherapy.com/:path*", "statusCode": 301 },
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/home-based", "destination": "/services", "permanent": true }
   ],
